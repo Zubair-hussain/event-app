@@ -1,0 +1,209 @@
+{
+  "sessions": {
+    "330038ec-7220-4133-b85c-0e8025f82748": {
+      "user_prefs": {
+        "destination": "Tokyo, Japan",
+        "start_date": "2025-10-22",
+        "end_date": "2025-10-27",
+        "num_days": 5,
+        "vacation_type": "adventure",
+        "budget": "mid",
+        "interests": [
+          "food",
+          "nightlife",
+          "nature"
+        ]
+      },
+      "created_at": "2025-10-22T13:14:53.400615",
+      "history": []
+    },
+    "c93bbd15-b213-428f-8500-f3283228c188": {
+      "user_prefs": {
+        "destination": "Tokyo, Japan",
+        "start_date": "2025-10-22",
+        "end_date": "2025-10-27",
+        "num_days": 5,
+        "vacation_type": "romantic",
+        "budget": "cheap",
+        "interests": [
+          "food",
+          "nightlife",
+          "nature"
+        ]
+      },
+      "created_at": "2025-10-22T13:16:59.832489",
+      "history": []
+    },
+    "f0478d8e-e705-482d-84df-91fddffcd393": {
+      "user_prefs": {
+        "destination": "Tokyo, Japan",
+        "start_date": "2025-10-22",
+        "end_date": "2025-10-27",
+        "num_days": 5,
+        "vacation_type": "romantic",
+        "budget": "cheap",
+        "interests": [
+          "food",
+          "nightlife",
+          "nature"
+        ]
+      },
+      "created_at": "2025-10-22T13:18:20.790039",
+      "history": []
+    },
+    "3f698e0e-ee29-4bd6-9b9c-f51c86b4aef8": {
+      "user_prefs": {
+        "destination": "Tokyo, Japan",
+        "start_date": "2025-10-23",
+        "end_date": "2025-10-28",
+        "num_days": 5,
+        "vacation_type": "romantic",
+        "budget": "cheap",
+        "interests": [
+          "food",
+          "nightlife",
+          "nature"
+        ]
+      },
+      "created_at": "2025-10-22T13:28:58.621587",
+      "history": []
+    },
+    "0b61d9a6-9c05-4b1c-a1e5-7e3e050544e2": {
+      "user_prefs": {
+        "destination": "Tokyo, Japan",
+        "start_date": "2025-10-22",
+        "end_date": "2025-10-27",
+        "num_days": 5,
+        "vacation_type": "romantic",
+        "budget": "cheap",
+        "interests": [
+          "food",
+          "nightlife",
+          "nature"
+        ]
+      },
+      "created_at": "2025-10-22T13:31:17.539070",
+      "history": []
+    },
+    "d283c348-3f53-4eb2-876a-26ea698429e1": {
+      "user_prefs": {
+        "destination": "Tokyo, Japan",
+        "start_date": "2025-10-22",
+        "end_date": "2025-10-27",
+        "num_days": 5,
+        "vacation_type": "romantic",
+        "budget": "cheap",
+        "interests": [
+          "food",
+          "nightlife",
+          "nature"
+        ]
+      },
+      "created_at": "2025-10-22T13:31:49.279179",
+      "history": []
+    },
+    "1c64dfe6-1f7f-40fc-b2f6-ee66e760b2ff": {
+      "user_prefs": {
+        "destination": "Tokyo, Japan",
+        "start_date": "2025-10-22",
+        "end_date": "2025-10-27",
+        "num_days": 5,
+        "vacation_type": "romantic",
+        "budget": "cheap",
+        "interests": [
+          "food",
+          "nightlife",
+          "nature"
+        ]
+      },
+      "created_at": "2025-10-22T13:32:27.405773",
+      "history": []
+    },
+    "51ebe9ed-730a-43df-bf6d-fd8bae34e0fd": {
+      "user_prefs": {
+        "destination": "Tokyo, Japan",
+        "start_date": "2025-10-23",
+        "end_date": "2025-10-28",
+        "num_days": 5,
+        "vacation_type": "romantic",
+        "budget": "cheap",
+        "interests": [
+          "food",
+          "nightlife",
+          "nature"
+        ]
+      },
+      "created_at": "2025-10-22T13:36:55.645665",
+      "history": []
+    },
+    "c83e370a-043d-4cbc-ac7b-127d08cd7d35": {
+      "user_prefs": {
+        "destination": "Tokyo, Japan",
+        "start_date": "2025-10-23",
+        "end_date": "2025-10-28",
+        "num_days": 5,
+        "vacation_type": "romantic",
+        "budget": "cheap",
+        "interests": [
+          "food",
+          "nightlife",
+          "nature"
+        ]
+      },
+      "created_at": "2025-10-22T13:37:36.507296",
+      "history": []
+    },
+    "5f7152b7-778e-4975-be57-2645079d5781": {
+      "user_prefs": {
+        "destination": "Tokyo, Japan",
+        "start_date": "2025-10-23",
+        "end_date": "2025-10-28",
+        "num_days": 5,
+        "vacation_type": "romantic",
+        "budget": "cheap",
+        "interests": [
+          "food",
+          "nightlife",
+          "nature"
+        ]
+      },
+      "created_at": "2025-10-22T13:38:06.720901",
+      "history": [
+        {
+          "timestamp": "2025-10-22T13:39:07.627880",
+          "queries": [
+            "top tourist attractions in Tokyo, Japan",
+            "major news or local events in Tokyo, Japan between 2025-10-23 and 2025-10-28",
+            "best restaurants and cafes in Tokyo, Japan"
+          ]
+        }
+      ]
+    },
+    "799d3333-2ac2-456b-852f-6d6a7e034031": {
+      "user_prefs": {
+        "destination": "Tokyo, Japan",
+        "start_date": "2025-10-23",
+        "end_date": "2025-10-28",
+        "num_days": 5,
+        "vacation_type": "romantic",
+        "budget": "cheap",
+        "interests": [
+          "food",
+          "nightlife",
+          "nature"
+        ]
+      },
+      "created_at": "2025-10-22T13:45:06.535790",
+      "history": [
+        {
+          "timestamp": "2025-10-22T13:46:24.121858",
+          "queries": [
+            "top tourist attractions in Tokyo, Japan",
+            "major news or local events in Tokyo, Japan between 2025-10-23 and 2025-10-28",
+            "best restaurants and cafes in Tokyo, Japan"
+          ]
+        }
+      ]
+    }
+  }
+}
